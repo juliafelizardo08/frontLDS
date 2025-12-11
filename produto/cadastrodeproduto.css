@@ -29,25 +29,33 @@ header{
     height: 30px;
 }
 
-#Logo{
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    width: 150px
+header {
+    display: flex;
+    align-items: center; 
+    padding: 5px; 
+    width: 100%; 
 }
-#Voltar, #Avancar {
+
+.menu-buttons {
+    margin-left: auto;  
+    display: flex; 
+    align-items: center;
+    margin-top: -10px; 
+}
+
+
+#btn-voltar, #btn-avancar {
     background: none;
-    border: #000080;
+    border: 1px solid #000080;
     font-size: 22px;
     color: white;
     cursor: pointer;
-    position: absolute;
-    top: 10px;   
-    left: 1300px;  
-    width: 10px; 
-    padding: 8px 8px;
+    padding: 5px 0px; 
 }
+#btn-avancar {
+    margin-left: 30px; 
 
+}
 
 #Continuar {
     background: #000080;
@@ -61,7 +69,6 @@ header{
     margin: 20px auto;    
     color: #eeeef5;
 }
-
 img{
     width: fit-content;
     height: 105px;

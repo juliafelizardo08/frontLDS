@@ -1,6 +1,6 @@
-const btnVoltar = document.getElementById("btnVoltar");
-const btnAvancar = document.getElementById("btnAvancar");
-const btnContinuar = document.getElementById("btnContinuar");
+const btnVoltar = document.getElementById("voltar");
+const btnAvancar = document.getElementById("avancar");
+const btnContinuar = document.getElementById("Continuar");
 
 const cpf = document.getElementById("cpf");
 const novaSenha = document.getElementById("novaSenha");
